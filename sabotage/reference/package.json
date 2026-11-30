@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "description": "HogHabits — the deliberately-instrumentable habit tracker for the PostHog GTM onboarding labs",
+  "engines": {
+    "node": ">=22.22.0"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
