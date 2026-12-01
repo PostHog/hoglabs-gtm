@@ -60,9 +60,9 @@ Still in your new org:
 
 ## 3. Get the app running
 
-You need Node 22.22 or newer (`node -v`) and this repo on your machine,
-cloned or downloaded. The app itself runs on Node 20.20+, but the wizard
-in Lab 07 needs 22.22+, so set that up now.
+The starter app and all labs require Node.js 22.22.0 or newer. Install the
+latest patch of a supported LTS release, check with `node -v`, and clone
+or download this repo.
 
 ```bash
 cd app-hoghabits

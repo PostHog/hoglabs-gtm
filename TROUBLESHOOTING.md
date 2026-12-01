@@ -134,7 +134,6 @@ especially `instrumentation-client.js` and config changes.
 
 ## Node version errors on `npm install`
 
-Use Node 22.22 or newer. Next 16 needs 20.9+, `posthog-node` needs
-20.20+, and the Lab 07 wizard needs 22.22+. Check with `node -v`, and if
+The starter app and labs require Node.js 22.22.0 or newer. Check with `node -v`, and if
 you use a version manager, `nvm install 22 && nvm use 22` (or similar)
 before installing.
